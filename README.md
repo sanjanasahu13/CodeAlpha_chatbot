@@ -21,7 +21,4 @@ Run the following command in the terminal:
 python chatbot.py 
 
 ## Author
-CodeAlpha Python project
-
-
- k
+Sanjana Sahu -  CodeAlpha Python projrcts
