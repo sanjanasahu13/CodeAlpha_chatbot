@@ -21,4 +21,4 @@ Run the following command in the terminal:
 python chatbot.py 
 
 ## Author
-Sanjana Sahu -  CodeAlpha Python projrcts
+Sanjana Sahu -  CodeAlpha Python Internship
